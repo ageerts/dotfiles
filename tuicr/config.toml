@@ -1,0 +1,9 @@
+theme = "catppuccin-mocha"   # 24 bundled themes, or your own
+diff_view = "side-by-side"   # or "unified"
+#editor = "nvim"              # for `e` / `:edit`; overrides $EDITOR
+leader = " "                 # prefix for leader shortcuts
+
+[[comment_types]]            # optional; reviews are untyped by default
+id = "issue"
+color = "red"
+definition = "must fix before merge"

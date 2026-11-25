@@ -25,6 +25,7 @@
     ~/.npmrc: npm/.npmrc
     ~/.aerospace.toml: aerospace/.aerospace.toml
     ~/.config/starship.toml: starship/starship.toml
+    ~/.config/tuicr/config.toml: tuicr/config.toml
 
 - create:
     ~/projects:
